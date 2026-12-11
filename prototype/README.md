@@ -8,6 +8,7 @@
 ## 실행
 
 ```bash
+cd prototype
 pnpm install
 pnpm dev   # http://localhost:3100
 ```
@@ -19,4 +20,4 @@ npx vercel        # 미리보기 배포
 npx vercel --prod # 운영 배포
 ```
 
-또는 이 폴더를 Git 저장소로 올린 뒤 Vercel에서 Import (Framework: Next.js, 설정 변경 불필요).
+Git 연동 배포 시 Vercel 프로젝트 Settings → Build and Deployment → **Root Directory**를 `prototype`으로 지정합니다.
